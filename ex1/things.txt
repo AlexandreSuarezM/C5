@@ -1,0 +1,12 @@
+basically 
+we get  a fucntion that generates procesors
+So we can keep them in a lsit
+register 
+creates a procesor by choosing a tipe variable
+proc is a data processor ? 
+
+for each item checkkk the list  ot itmems
+set up flag to false 
+loop the validations on the lsit of procesor
+if its found set it to true
+and if not false error it 
